@@ -1,0 +1,19 @@
+# Calls
+
+Start a call from the button in a conversation's header, or join one already running with **Join call**. During a call you can turn your microphone and camera on and off, and hang up.
+
+Your camera can take several seconds to start, depending on the camera.
+
+## Calls need the High Performance Backend
+
+Tala's calls currently work only on servers with Talk's [High Performance Backend](https://nextcloud-talk.readthedocs.io/en/latest/quick-install/) (the external signaling server). On a server without it, chat works normally and calls show an error saying so. Support for other servers is planned.
+
+Your server's administrator can tell you whether it's set up.
+
+## Incoming calls
+
+While Tala is running, including from the tray, an incoming call rings and shows **Accept** and **Decline**. If the window is hidden, it opens for the call. On Wayland, the desktop may not let it come to the front, so look for the popup too.
+
+## Not included
+
+Screen sharing and call backgrounds aren't part of Tala.

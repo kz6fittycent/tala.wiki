@@ -1,0 +1,34 @@
+# Chat
+
+## Messages
+
+Press Enter to send and Shift+Enter for a new line.
+
+Right-click a message, or use its **More actions** button, to reply, copy its text, edit it or delete it. You can edit and delete your own messages, and moderators can delete other people's. Your server may limit how long after sending you can do this, and Tala shows the server's answer if it refuses.
+
+## Attachments
+
+The attach button uploads a file to the Talk folder in your Nextcloud files, then shares it into the conversation. Attachments aren't available in conversations hosted on another server.
+
+## Conversations
+
+Right-click a conversation, or use its options button, for these:
+
+- **Archive** moves it to the Archived section at the bottom of the list. **Unarchive** moves it back. This only changes your own view and applies on your other devices too.
+- **Remove chat** takes you out of the conversation and you lose access to its messages. It carries on for everyone else. Tala has no option to delete a conversation for everyone.
+
+## Hiding the archive
+
+Untick **Show archived** in the menu to take the Archived section out of Tala's list. This applies on this computer only. Archived conversations can still alert you and ring, as your server decides.
+
+## Notifications
+
+Popups come from your server's notifications, so its settings decide what alerts you. Nothing pops up for the conversation you have open and focused. Reading a conversation in Tala clears its notifications on your other devices too.
+
+While the window isn't focused, the dock icon shows your unread count, leaving out archived and muted conversations. The dock only has an icon to mark while Tala is open or pinned, so pin it if you keep Tala in the tray.
+
+## Conversations on other servers
+
+Invitations to conversations on another Nextcloud server appear above the list with **Accept** and **Decline**. Accepted conversations show a globe icon, with their host in its tooltip. Your server may need federation turned on by its administrator.
+
+Federation support is new and hasn't yet been tested against a real federated conversation. Please [report](https://github.com/kz6fittycent/tala/issues) anything that doesn't work.

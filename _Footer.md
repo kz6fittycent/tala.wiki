@@ -1,0 +1,1 @@
+Tala is free software (AGPL-3.0) with no warranty. It's an independent project, not affiliated with or endorsed by Nextcloud GmbH. · [Issues](https://github.com/kz6fittycent/tala/issues) · [Source](https://github.com/kz6fittycent/tala) · [Ko-fi](https://ko-fi.com/kz6fittycent)
