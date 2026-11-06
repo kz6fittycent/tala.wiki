@@ -1,6 +1,18 @@
 # Installation
 
-Tala isn't published as a package yet. A snap is on its way, and this page will have the instructions when it's ready.
+## Snap (test builds)
+
+Tala is on the Snap Store's candidate channel only, for testing. There's no stable release yet.
+
+    sudo snap install tala --channel=latest/candidate
+
+Then connect the permissions it needs, which aren't connected automatically:
+
+    sudo snap connect tala:password-manager-service
+    sudo snap connect tala:camera
+    sudo snap connect tala:audio-record
+
+Tala needs the first one to save your sign-in, the second for video and the third for your microphone.
 
 ## Building from source
 
