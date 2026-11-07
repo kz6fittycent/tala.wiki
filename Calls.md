@@ -12,11 +12,13 @@ The conversation's chat sits beside the video, under your own camera, so you can
 
 While the chat is hidden, new messages in that conversation appear as popups.
 
-## Calls need the High Performance Backend
+## Servers with and without the High Performance Backend
 
-Tala's calls currently work only on servers with Talk's [High Performance Backend](https://nextcloud-talk.readthedocs.io/en/latest/quick-install/) (the external signaling server). On a server without it, chat works normally and calls show an error saying so. Support for other servers is planned.
+Tala uses whichever your server has set up. With Talk's [High Performance Backend](https://nextcloud-talk.readthedocs.io/en/latest/quick-install/), a media server carries the call.
 
-Your server's administrator can tell you whether it's set up.
+Without it, everyone connects directly to everyone else. That suits small calls: each extra person adds to what your computer and connection have to send, so a large call can struggle. Direct connections may also fail between some networks unless your server has a TURN server set up, which your administrator can add.
+
+Calls in conversations hosted on another server still need the High Performance Backend.
 
 ## Incoming calls
 

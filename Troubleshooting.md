@@ -8,9 +8,13 @@ Tala keeps your sign-in in your desktop keyring through the Secret Service, whic
 
 Your server no longer accepts Tala's app password, perhaps because it was revoked in your security settings. Sign in again from that screen.
 
-## Calls fail with a message about the High Performance Backend
+## A call says it needs the High Performance Backend
 
-Your server doesn't have it. See [[Calls]].
+That's a conversation hosted on another server, and those calls need it. See [[Calls]].
+
+## A call connects but I can't see or hear the other person
+
+On a server without the High Performance Backend, you connect directly to each other, and some networks block that. Your server's administrator can add a TURN server to get around it. See [[Calls]].
 
 ## No chime
 

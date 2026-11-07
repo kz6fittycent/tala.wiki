@@ -24,7 +24,7 @@ The people and conversations in this wiki's pictures are made up.
 ## What it needs
 
 - A Nextcloud server with Talk.
-- For calls, a server with Talk's High Performance Backend. See [[Calls]].
+- For large calls, a server with Talk's High Performance Backend. See [[Calls]].
 - A desktop keyring, such as GNOME Keyring, to hold your sign-in.
 
 ## Start here
