@@ -32,3 +32,11 @@ Please [open an issue](https://github.com/kz6fittycent/tala/issues) saying what 
 - `~/.config/tala/log.previous.txt` for the run before
 
 Logs leave out passwords and message text, but they can include your server's address and conversation tokens, so look before you post one.
+
+## Reporting a problem
+
+Choose **Report a problem…** from the menu, or the link on the sign-in screen. You don't have to write anything: Tala's recent log and what it can check about your setup go with the report. No GitHub account is needed.
+
+Reports become public issues on Tala's GitHub page. Your server address, username, room tokens, IP addresses and home folder name are masked first, and Tala's log doesn't include your messages. **What gets sent** shows all of it before you send. If you add contact details, they're public too.
+
+After a crash, Tala offers to report it. A report that can't be sent is saved and tried again the next time Tala starts.
