@@ -33,7 +33,7 @@ People who have no account on your server can still chat and call with you, in t
 
 Then start a call from the conversation's header, as usual. Anyone with the link can join until you turn it off, so only share it with people you mean to invite.
 
-These conversations show a link icon in your list. To see the link again, or to choose **Turn off link**, right-click the conversation, or use its options button, and choose **Guest link…**. Turning it off removes guests' access and keeps the conversation for people with accounts.
+These conversations show a link icon in your list. To see the link again, or to choose **Turn off link**, right-click the conversation, or use its options button, and choose **Guest link…**. Turning it off removes guests' access and keeps the conversation for people with accounts. When you're finished with a conversation, **Delete for everyone…** in the same menu removes it entirely, for everyone in it.
 
 Your server's administrator decides whether you can create these, whether they need a password, and whether email invitations work.
 

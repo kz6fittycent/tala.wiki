@@ -15,7 +15,8 @@ The attach button uploads a file to the Talk folder in your Nextcloud files, the
 Right-click a conversation, or use its options button, for these:
 
 - **Archive** moves it to the Archived section at the bottom of the list. **Unarchive** moves it back. This only changes your own view and applies on your other devices too.
-- **Remove chat** takes you out of the conversation and you lose access to its messages. It carries on for everyone else. Tala has no option to delete a conversation for everyone.
+- **Remove chat** takes you out of the conversation and you lose access to its messages. It carries on for everyone else.
+- **Delete for everyone…** deletes the conversation and all its messages for everybody, guests included, and can't be undone. It's offered to moderators of [guest conversations](Getting-Started#inviting-someone-without-an-account), and of groups where you're the only moderator and so can't leave.
 
 ## Hiding the archive
 
