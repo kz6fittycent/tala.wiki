@@ -21,6 +21,22 @@ Your conversations are on the left and the open chat is on the right. In a narro
 
 ![Searching for a person](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/new-conversation.png)
 
+## Inviting someone without an account
+
+People who have no account on your server can still chat and call with you, in their web browser.
+
+1. Choose **New conversation**, then **Invite someone without an account**.
+2. Name the conversation, and add a password if you want one.
+3. Choose **Copy link** and send it to them however you like, or type their email address and have your server send the invitation. Send any password separately.
+
+![The guest link dialog](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/guest-link.png)
+
+Then start a call from the conversation's header, as usual. Anyone with the link can join until you turn it off, so only share it with people you mean to invite.
+
+These conversations show a link icon in your list. To see the link again, or to choose **Turn off link**, right-click the conversation, or use its options button, and choose **Guest link…**. Turning it off removes guests' access and keeps the conversation for people with accounts.
+
+Your server's administrator decides whether you can create these, whether they need a password, and whether email invitations work.
+
 ## Closing and quitting
 
 While a tray icon is available, closing the window keeps Tala running in the tray, so messages and calls still reach you. To stop it completely, choose **Quit Tala** from the tray menu.
