@@ -2,9 +2,15 @@
 
 Start a call from the button in a conversation's header, or join one already running with **Join call**. During a call you can turn your microphone and camera on and off, and hang up.
 
-While you wait for an answer you hear a ringing tone, for up to a minute. The other person's video fills the window, cropped to fit, and your own camera stays in the corner. With more people, everyone shares the window evenly.
+While you wait for an answer you hear a ringing tone, for up to a minute. The other person's video fills the space beside the chat, cropped to fit, and your own camera sits above the chat. With more people, everyone shares that space evenly.
 
 Your camera can take several seconds to start, depending on the camera. The call doesn't wait for it: the other side rings straight away, and your video follows once the camera is ready.
+
+## Chat during a call
+
+The conversation's chat sits beside the video, under your own camera, so you can share a link or a file without leaving the call. In a narrow window it goes under the video instead. The chat button in the call's controls hides it, giving the video the whole window, and Tala remembers your choice for the next call.
+
+While the chat is hidden, new messages in that conversation appear as popups.
 
 ## Calls need the High Performance Backend
 
