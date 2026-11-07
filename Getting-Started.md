@@ -17,9 +17,20 @@ Tala never sees your Nextcloud password. Your server issues an app password for 
 Your conversations are on the left and the open chat is on the right. In a narrow window, only one of them shows at a time.
 
 - Choose a conversation to open its chat. Calls start from the button in its header.
-- **New conversation**, at the top of the list, searches for a person to chat with one-to-one. Group conversations can't be started from Tala yet.
+- **New conversation**, at the top of the list, searches for a person to chat with one-to-one, or starts a [group](#starting-a-group).
 
 ![Searching for a person](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/new-conversation.png)
+
+## Starting a group
+
+1. Choose **New conversation**, then **New group**.
+2. Name the group.
+3. Search for people and pick each one. You can also add people later.
+4. Choose **Create**.
+
+![Creating a group](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/new-group.png)
+
+You're the group's owner. See [[Chat|Chat#groups]] for managing it afterwards.
 
 ## Inviting someone without an account
 

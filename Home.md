@@ -14,6 +14,7 @@ The people and conversations in this wiki's pictures are made up.
 
 - Chat: replies, reactions, editing, deleting, file uploads and image previews.
 - Audio and video calls, with incoming call ringing.
+- Group conversations: create them, manage who's in them and choose moderators.
 - Invite people with no account, by link or email. See [[Getting started|Getting-Started]].
 - Desktop notifications with a chime, and an unread count on the dock icon.
 - Runs in the tray and can start at login, so messages and calls still reach you.

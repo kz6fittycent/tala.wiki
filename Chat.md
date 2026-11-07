@@ -18,6 +18,20 @@ Right-click a conversation, or use its options button, for these:
 - **Remove chat** takes you out of the conversation and you lose access to its messages. It carries on for everyone else.
 - **Delete for everyone…** deletes the conversation and all its messages for everybody, guests included, and can't be undone. It's offered to moderators of [guest conversations](Getting-Started#inviting-someone-without-an-account), and of groups where you're the only moderator and so can't leave.
 
+## Groups
+
+Open **Members** with the people icon in a conversation's header, or from its options, to see who's in a group or a conversation with a guest link.
+
+![The member list](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/members.png)
+
+Moderators can also:
+
+- Add someone, using the search at the top.
+- Use the options next to a person to remove them, or to make them a moderator or stop them being one.
+- Choose **Rename…** from the conversation's options.
+
+To leave a group when you're its only moderator, make someone else a moderator first. A conversation hosted on another server only shows the list, because that server manages its members.
+
 ## Hiding the archive
 
 Untick **Show archived** in the menu to take the Archived section out of Tala's list. This applies on this computer only. Archived conversations can still alert you and ring, as your server decides.
