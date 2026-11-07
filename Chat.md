@@ -6,6 +6,28 @@ Press Enter to send and Shift+Enter for a new line.
 
 Right-click a message, or use its **More actions** button, to reply, copy its text, edit it or delete it. You can edit and delete your own messages, and moderators can delete other people's. Your server may limit how long after sending you can do this, and Tala shows the server's answer if it refuses.
 
+## Formatting
+
+Messages can use Markdown, the same as in Talk on the web:
+
+| Type | To get |
+|---|---|
+| `**bold**` | **bold** |
+| `*italic*` | *italic* |
+| `~~struck out~~` | ~~struck out~~ |
+| `` `code` `` | `code` |
+| `[a label](https://example.com)` | a link |
+| `# Heading` | a heading (`#` to `######`) |
+| `> quoted` | a quote |
+| `- item` or `1. item` | a list |
+| `- [ ] to do` or `- [x] done` | a task list |
+| three backticks on the lines around some text | a code block |
+| `---` | a divider |
+
+Put a backslash before a character to keep it as typed, as in `\*not italic\*`. Tables stay as typed text, and images in Markdown aren't drawn. Your message shows as you typed it until the server's copy arrives.
+
+![A formatted message](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/markdown.png)
+
 ## Mentioning someone
 
 Type `@` at the start of a word to see who you can mention. Keep typing to narrow the list, which matches on one word of a name. Use the arrow keys and Enter or Tab to choose, or click. Escape closes the list. The conversation itself is also offered, to mention everyone in it.
