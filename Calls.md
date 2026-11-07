@@ -14,6 +14,8 @@ Your server's administrator can tell you whether it's set up.
 
 ## Incoming calls
 
+![An incoming call with Accept and Decline](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/incoming-call.png)
+
 While Tala is running, including from the tray, an incoming call rings and shows **Accept** and **Decline**. If the window is hidden, it opens for the call. On Wayland, the desktop may not let it come to the front, so look for the popup too.
 
 ## Not included

@@ -11,5 +11,5 @@
 
 **Help**
 - [[Troubleshooting]]
-- [Report a problem](https://github.com/kz6fittycent/tala/issues)
+- [Report a problem](Troubleshooting#reporting-a-problem)
 - [Support Tala](https://ko-fi.com/kz6fittycent)

@@ -6,6 +6,10 @@ Tala runs on Linux and is at an early stage. It's an independent project, not af
 
 If Tala is useful to you, a tip on [Ko-fi](https://ko-fi.com/kz6fittycent), one-time or monthly, helps keep it going (**Support Tala** in the app's menu).
 
+![Tala](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/main-dark.png)
+
+The people and conversations in this wiki's pictures are made up.
+
 ## What it does
 
 - Chat: replies, reactions, editing, deleting, file uploads and image previews.

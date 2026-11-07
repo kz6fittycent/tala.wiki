@@ -2,6 +2,8 @@
 
 The menu (⋮) above the conversation list holds these.
 
+![The menu](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/menu.png)
+
 ## Account
 
 The top of the menu shows who you're signed in as and on which server. Choose it, then **Change server…**, to move to another server or address.
@@ -12,7 +14,11 @@ Tala uses one account at a time.
 
 ## Appearance
 
+![Theme and accent color](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/appearance.png)
+
 **Appearance…** sets the theme (System, Light or Dark) and the accent color. The title bar is drawn by your desktop, so it may keep following your system theme.
+
+![The light theme](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/main-light.png)
 
 ## Message sound
 
