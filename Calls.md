@@ -2,7 +2,9 @@
 
 Start a call from the button in a conversation's header, or join one already running with **Join call**. During a call you can turn your microphone and camera on and off, and hang up.
 
-Your camera can take several seconds to start, depending on the camera.
+While you wait for an answer you hear a ringing tone, for up to a minute. The other person's video fills the window, cropped to fit, and your own camera stays in the corner. With more people, everyone shares the window evenly.
+
+Your camera can take several seconds to start, depending on the camera. The call doesn't wait for it: the other side rings straight away, and your video follows once the camera is ready.
 
 ## Calls need the High Performance Backend
 
