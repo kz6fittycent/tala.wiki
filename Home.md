@@ -12,7 +12,7 @@ The people and conversations in this wiki's pictures are made up.
 
 ## What it does
 
-- Chat: replies, reactions, mentions, Markdown, editing, deleting, file uploads and image previews.
+- Chat: replies, reactions, mentions, Markdown, message search, editing, deleting, file uploads and image previews.
 - Audio and video calls, with incoming call ringing.
 - Group conversations: create them, manage who's in them and choose moderators.
 - Invite people with no account, by link or email. See [[Getting started|Getting-Started]].

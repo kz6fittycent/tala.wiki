@@ -6,6 +6,16 @@ Press Enter to send and Shift+Enter for a new line.
 
 Right-click a message, or use its **More actions** button, to reply, copy its text, edit it or delete it. You can edit and delete your own messages, and moderators can delete other people's. Your server may limit how long after sending you can do this, and Tala shows the server's answer if it refuses.
 
+## Searching
+
+The search button at the top of the conversation list looks through all your conversations. The one at the top of an open conversation looks through just that conversation. Results appear as you type, and **Show more** brings in the next ones.
+
+![Search results](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/search.png)
+
+Choose a result to read it among the messages around it, with the date shown. **Back** returns to your results, and **Open conversation** goes to that conversation at its latest messages, not at the message you found. Looking at results doesn't mark anything as read.
+
+![A found message among its neighbors](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/search-context.png)
+
 ## Formatting
 
 Messages can use Markdown, the same as in Talk on the web:
