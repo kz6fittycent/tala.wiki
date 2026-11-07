@@ -6,6 +6,12 @@ Press Enter to send and Shift+Enter for a new line.
 
 Right-click a message, or use its **More actions** button, to reply, copy its text, edit it or delete it. You can edit and delete your own messages, and moderators can delete other people's. Your server may limit how long after sending you can do this, and Tala shows the server's answer if it refuses.
 
+## Mentioning someone
+
+Type `@` at the start of a word to see who you can mention. Keep typing to narrow the list, which matches on one word of a name. Use the arrow keys and Enter or Tab to choose, or click. Escape closes the list. The conversation itself is also offered, to mention everyone in it.
+
+![Mention suggestions](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/mentions.png)
+
 ## Attachments
 
 The attach button uploads a file to the Talk folder in your Nextcloud files, then shares it into the conversation. Attachments aren't available in conversations hosted on another server.
@@ -17,6 +23,10 @@ Right-click a conversation, or use its options button, for these:
 - **Archive** moves it to the Archived section at the bottom of the list. **Unarchive** moves it back. This only changes your own view and applies on your other devices too.
 - **Remove chat** takes you out of the conversation and you lose access to its messages. It carries on for everyone else.
 - **Delete for everyone…** deletes the conversation and all its messages for everybody, guests included, and can't be undone. It's offered to moderators of [guest conversations](Getting-Started#inviting-someone-without-an-account), and of groups where you're the only moderator and so can't leave.
+
+## Avatars
+
+Tala shows the picture someone chose for their account, and a conversation's uploaded picture. Everyone else gets a letter in your accent color. That includes emoji conversation avatars, guests and people on other servers.
 
 ## Groups
 
