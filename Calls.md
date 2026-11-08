@@ -12,6 +12,16 @@ The conversation's chat sits beside the video, under your own camera, so you can
 
 While the chat is hidden, new messages in that conversation appear as popups.
 
+## Sharing your screen
+
+The screen share button in the call's controls opens your desktop's own picker, where you choose a whole screen or a single window. Cancel it and nothing is shared.
+
+While you share, a bar above the call says so, with **Stop sharing**. Your shared screen also shows in the call, as the others see it, so you can follow along while you present. If you share the whole screen while Tala is in view, that picture shows itself inside itself; sharing a single window avoids it. Closing a window you're sharing stops the share too.
+
+When someone else shares their screen, it takes the main space, uncropped, with everyone's video in a row below it. Seeing other people's screens needs Tala 0.5.1 or newer, and sharing your own needs 0.6.0.
+
+Sharing has been tried on GNOME under Wayland. Other desktops should work if they provide the screen-sharing portal, but haven't been tried.
+
 ## Servers with and without the High Performance Backend
 
 Tala uses whichever your server has set up. With Talk's [High Performance Backend](https://nextcloud-talk.readthedocs.io/en/latest/quick-install/), a media server carries the call.
@@ -28,4 +38,4 @@ While Tala is running, including from the tray, an incoming call rings and shows
 
 ## Not included
 
-Screen sharing and call backgrounds aren't part of Tala.
+Call backgrounds aren't part of Tala.
