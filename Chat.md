@@ -4,7 +4,23 @@
 
 Press Enter to send and Shift+Enter for a new line.
 
+Your own messages show one tick once sent and two once everyone in the conversation has read them. In a group, that means every member, including people who are in it through a group or team. Anyone who keeps their read status private in their Nextcloud settings doesn't count, and if you keep yours private you don't see ticks at all.
+
+Unsent text stays in each conversation's message box when you switch conversations, and when you quit and restart Tala. It's kept on this computer only.
+
+Messages saying someone joined or left a call aren't shown. The "Call ended" message already says who took part and for how long.
+
 Right-click a message, or use its **More actions** button, to reply, copy its text, edit it or delete it. You can edit and delete your own messages, and moderators can delete other people's. Your server may limit how long after sending you can do this, and Tala shows the server's answer if it refuses.
+
+## Reactions
+
+The reaction button beside a message offers six quick choices, and **More…** opens a larger set.
+
+## Polls
+
+In a group conversation, the poll button beside the message box creates a poll: a question, two or more answers, whether people may pick more than one, and whether results stay hidden until the poll ends.
+
+A poll shows in the chat as a card. **Open poll** lets you vote, then shows the results, and **Change vote** lets you vote again while it's open. The person who asked, and moderators, can **End poll**.
 
 ## Searching
 
@@ -46,7 +62,9 @@ Type `@` at the start of a word to see who you can mention. Keep typing to narro
 
 ## Attachments
 
-The attach button uploads a file to the Talk folder in your Nextcloud files, then shares it into the conversation. Attachments aren't available in conversations hosted on another server.
+The attach button uploads a file to the Talk folder in your Nextcloud files, then shares it into the conversation. You can also drag files from your file manager onto an open conversation. Folders can't be sent.
+
+While a file uploads, its progress shows in the chat with **Cancel**. Attachments aren't available in conversations hosted on another server.
 
 ## Conversations
 
@@ -55,6 +73,10 @@ Right-click a conversation, or use its options button, for these:
 - **Archive** moves it to the Archived section at the bottom of the list. **Unarchive** moves it back. This only changes your own view and applies on your other devices too.
 - **Remove chat** takes you out of the conversation and you lose access to its messages. It carries on for everyone else.
 - **Delete for everyone…** deletes the conversation and all its messages for everybody, guests included, and can't be undone. It's offered to moderators of [guest conversations](Getting-Started#inviting-someone-without-an-account), and of groups where you're the only moderator and so can't leave.
+
+## Status
+
+In a one-to-one conversation, a dot on the other person's picture shows whether they're online (green), away (amber) or not to be disturbed (red). Their status message appears under their name in the conversation's header. To set your own, see [[Settings]].
 
 ## Avatars
 
@@ -68,9 +90,9 @@ Open **Members** with the people icon in a conversation's header, or from its op
 
 Moderators can also:
 
-- Add someone, using the search at the top.
+- Add someone, using the search at the top. The search also finds Nextcloud groups and teams, which join as one entry and keep their membership up to date on the server.
 - Use the options next to a person to remove them, or to make them a moderator or stop them being one.
-- Choose **Rename…** from the conversation's options.
+- Choose **Name and description…** from the conversation's options. The description shows under the conversation's name in its header.
 
 To leave a group when you're its only moderator, make someone else a moderator first. A conversation hosted on another server only shows the list, because that server manages its members.
 

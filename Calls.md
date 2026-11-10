@@ -10,7 +10,7 @@ Your camera can take several seconds to start, depending on the camera. The call
 
 The conversation's chat sits beside the video, under your own camera, so you can share a link or a file without leaving the call. In a narrow window it goes under the video instead. The chat button in the call's controls hides it, giving the video the whole window, and Tala remembers your choice for the next call.
 
-While the chat is hidden, new messages in that conversation appear as popups.
+While the chat is hidden, new messages in that conversation appear as popups, and the chat button shows how many are unread.
 
 ## Sharing your screen
 

@@ -12,6 +12,12 @@ This starts a new sign-in. You stay on the current server until it succeeds. Tal
 
 Tala uses one account at a time.
 
+## Status
+
+**Status** sets yours: Online, Away, Do not disturb or Invisible. Do not disturb stops Tala's message popups and chime, and your server holds back notifications on your other devices. Calls are left to your server. Invisible makes you appear offline.
+
+While your status is Online, Tala tells your server whether you're here. Five minutes with Tala's window unfocused counts as away, and you're shown online again as soon as you come back. A status you choose by hand stays as you set it.
+
 ## Appearance
 
 ![Theme and accent color](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/appearance.png)
