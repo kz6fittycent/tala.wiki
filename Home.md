@@ -13,7 +13,7 @@ The people and conversations in this wiki's pictures are made up.
 ## What it does
 
 - Chat: replies, reactions, mentions, Markdown, polls, read ticks, message search, editing, deleting, file uploads by button or drag and drop, and image previews.
-- Audio and video calls, with incoming call ringing.
+- Audio and video calls, with incoming call ringing, screen sharing and background blur.
 - Group conversations: create them, add people, groups and teams, choose moderators and describe them.
 - Online, away and Do not disturb status, yours and other people's.
 - Invite people with no account, by link or email. See [[Getting started|Getting-Started]].

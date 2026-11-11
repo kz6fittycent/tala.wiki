@@ -16,6 +16,10 @@ That's a conversation hosted on another server, and those calls need it. See [[C
 
 On a server without the High Performance Backend, you connect directly to each other, and some networks block that. Your server's administrator can add a TURN server to get around it. See [[Calls]].
 
+## The desktop says Tala isn't responding during a call
+
+Some older webcams take several seconds to start or to change settings, and GNOME may ask whether to force Tala to quit. Choose **Wait**: the call carries on. Modern webcams don't do this. If it keeps happening, [report it](#reporting-a-problem) from the menu right after a call, so the log goes with it.
+
 ## No chime
 
 Check **Message sound** in the menu and your desktop's Do Not Disturb and notification settings. Not every notification system plays sounds this way.
