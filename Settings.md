@@ -1,6 +1,6 @@
 # Settings
 
-The menu (⋮) above the conversation list holds these.
+The menu above the conversation list holds these: it opens from your picture (or your initial) in the top corner, which also shows your status as a colored dot.
 
 ![The menu](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/menu.png)
 
