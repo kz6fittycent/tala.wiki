@@ -12,6 +12,12 @@ The conversation's chat sits beside the video, under your own camera, so you can
 
 While the chat is hidden, new messages in that conversation appear as popups, and the chat button shows how many are unread.
 
+## Blurring your background
+
+The blur button beside the camera button blurs everything behind you, in what others see and in your own preview. Tala finds you in each frame on your own computer, so it works the same with or without the High Performance Backend, and nothing extra goes to the server. Tala remembers your choice for the next call. It uses some processor time while it's on (about half of one core on a recent desktop), and it's off while your camera is.
+
+Tala blurs only; it doesn't replace the background with a picture. If you'd rather have a picture, a virtual camera can do it: OBS Studio with a background-removal filter, fed to Tala through v4l2loopback, shows up as another camera.
+
 ## Sharing your screen
 
 The screen share button in the call's controls opens your desktop's own picker, where you choose a whole screen or a single window. Cancel it and nothing is shared.
@@ -35,7 +41,3 @@ Calls in conversations hosted on another server still need the High Performance 
 ![An incoming call with Accept and Decline](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/incoming-call.png)
 
 While Tala is running, including from the tray, an incoming call rings and shows **Accept** and **Decline**. If the window is hidden, it opens for the call. On Wayland, the desktop may not let it come to the front, so look for the popup too.
-
-## Not included
-
-Call backgrounds aren't part of Tala.
