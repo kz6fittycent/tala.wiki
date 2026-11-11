@@ -28,6 +28,14 @@ The window has to be unfocused and Tala's icon has to be on the dock, so pin it 
 
 Your desktop needs a tray host. On GNOME, that's an AppIndicator extension.
 
+## Nobody's status shows, or there's no Status in the menu
+
+Statuses come from your server's **User status** app. With it disabled, Tala hides the Status choice and shows no dots; a server admin can enable it under Apps, or with `occ app:enable user_status`, and Tala picks it up when restarted. With it enabled, people who haven't been active since show no dot until they are, just as in the web interface.
+
+## A dropped file isn't sent
+
+Tala runs in a snap, which can only open files you give it. Files in your home folder work. For files on a USB drive or another disk, connect the permission once with `sudo snap connect tala:removable-media`, or use the attach button, which can open files anywhere.
+
 ## Reporting a problem
 
 Choose **Report a problem…** from the menu, or the link on the sign-in screen. You don't have to write anything: Tala's recent log and what it can check about your setup go with the report. No GitHub account is needed.

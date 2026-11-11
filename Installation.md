@@ -1,18 +1,25 @@
 # Installation
 
-## Snap (test builds)
+## Snap
 
-Tala is on the Snap Store's candidate channel only, for testing. There's no stable release yet.
+Tala is a snap for 64-bit Linux (amd64):
+
+    sudo snap install tala
+
+New versions go to the candidate channel first, for testing. To help test them:
 
     sudo snap install tala --channel=latest/candidate
+    # or, if Tala is already installed:
+    sudo snap refresh tala --channel=latest/candidate
 
 Then connect the permissions it needs, which aren't connected automatically:
 
     sudo snap connect tala:password-manager-service
     sudo snap connect tala:camera
     sudo snap connect tala:audio-record
+    sudo snap connect tala:removable-media
 
-Tala needs the first one to save your sign-in, the second for video and the third for your microphone.
+Tala needs the first to save your sign-in, the second for video, the third for your microphone and the last to send files dragged from USB drives and other disks. Files in your home folder work without it.
 
 ## Building from source
 

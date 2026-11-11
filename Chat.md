@@ -22,6 +22,8 @@ In a group conversation, the poll button beside the message box creates a poll: 
 
 A poll shows in the chat as a card. **Open poll** lets you vote, then shows the results, and **Change vote** lets you vote again while it's open. The person who asked, and moderators, can **End poll**.
 
+![A poll's results](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/poll.png)
+
 ## Searching
 
 The search button at the top of the conversation list looks through all your conversations. The one at the top of an open conversation looks through just that conversation. Results appear as you type, and **Show more** brings in the next ones.
@@ -62,7 +64,7 @@ Type `@` at the start of a word to see who you can mention. Keep typing to narro
 
 ## Attachments
 
-The attach button uploads a file to the Talk folder in your Nextcloud files, then shares it into the conversation. You can also drag files from your file manager onto an open conversation. Folders can't be sent.
+The attach button uploads a file to the Talk folder in your Nextcloud files, then shares it into the conversation. You can also drag files from your file manager onto an open conversation. Folders can't be sent. Dragging from a USB drive or another disk needs the `removable-media` permission (see [[Installation]]); if Tala isn't allowed to open a file, it says so and sends nothing, and the attach button can still pick it.
 
 While a file uploads, its progress shows in the chat with **Cancel**. Attachments aren't available in conversations hosted on another server.
 
@@ -77,6 +79,10 @@ Right-click a conversation, or use its options button, for these:
 ## Status
 
 In a one-to-one conversation, a dot on the other person's picture shows whether they're online (green), away (amber) or not to be disturbed (red). Their status message appears under their name in the conversation's header. To set your own, see [[Settings]].
+
+![A one-to-one conversation with the other person online](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/one-to-one.png)
+
+Someone with no status, or who hasn't been active lately, counts as offline and shows no dot, as in Nextcloud's web interface. Statuses need the **User status** app enabled on your server.
 
 ## Avatars
 

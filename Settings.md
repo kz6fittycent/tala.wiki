@@ -18,6 +18,10 @@ Tala uses one account at a time.
 
 While your status is Online, Tala tells your server whether you're here. Five minutes with Tala's window unfocused counts as away, and you're shown online again as soon as you come back. A status you choose by hand stays as you set it.
 
+![Choosing your status](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/status.png)
+
+If your server doesn't have the **User status** app enabled, Tala shows no Status choice and no dots. A server admin can enable it under Apps, or with `occ app:enable user_status`.
+
 ## Appearance
 
 ![Theme and accent color](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/appearance.png)
