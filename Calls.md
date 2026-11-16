@@ -12,11 +12,18 @@ The conversation's chat sits beside the video, under your own camera, so you can
 
 While the chat is hidden, new messages in that conversation appear as popups, and the chat button shows how many are unread.
 
-## Blurring your background
+## Your background
 
-The blur button beside the camera button blurs everything behind you, in what others see and in your own preview. Tala finds you in each frame on your own computer, so it works the same with or without the High Performance Backend, and nothing extra goes to the server. Tala remembers your choice for the next call. It uses some processor time while it's on (about half of one core on a recent desktop), and it's off while your camera is.
+The **Background** button beside the camera button lets you choose what's behind you, in what others see and in your own preview:
 
-Tala blurs only; it doesn't replace the background with a picture. If you'd rather have a picture, a virtual camera can do it: OBS Studio with a background-removal filter, fed to Tala through v4l2loopback, shows up as another camera.
+- **None**, the camera as it is.
+- **Blur**, which blurs everything behind you.
+- One of Tala's pictures: Sky, Wall, Hills, Leaves or Lights.
+- **Add a picture…** for one of your own: a JPEG, PNG, WebP, GIF or BMP. Tala keeps a copy, so moving or deleting the original doesn't matter, and **Change picture…** swaps it. A picture is cropped to fit the camera's shape, from the middle.
+
+Tala finds you in each frame on your own computer, so it works the same with or without the High Performance Backend, and nothing extra goes to the server. Tala remembers your choice for the next call. It uses some processor time while it's on (about half of one core on a recent desktop), and it's off while your camera is. Pictures need Tala 0.9.0 or newer.
+
+Your own preview is mirrored, as a mirror would be, so any writing in a picture reads backwards to you. Others see it the right way round.
 
 ## Sharing your screen
 

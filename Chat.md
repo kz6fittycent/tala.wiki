@@ -8,6 +8,10 @@ Your own messages show one tick once sent and two once everyone in the conversat
 
 Unsent text stays in each conversation's message box when you switch conversations, and when you quit and restart Tala. It's kept on this computer only.
 
+While someone else in the conversation is typing, a line above the message box says so, as in "Maya is typing…". They see the same when you type, from Tala 0.9.0 on. This follows your Nextcloud setting: if you keep your typing private in Talk's settings, others don't see you type and you don't see them.
+
+To pass typing back and forth, Tala has to be present in the conversation, and while it is, your server holds back its notifications for ordinary messages there, on your phone and other devices too. So Tala is only present while its window has focus with that conversation open, and leaves the moment you switch away. Mentions still notify you as usual.
+
 Messages saying someone joined or left a call aren't shown. The "Call ended" message already says who took part and for how long.
 
 Right-click a message, or use its **More actions** button, to reply, copy its text, edit it or delete it. You can edit and delete your own messages, and moderators can delete other people's. Your server may limit how long after sending you can do this, and Tala shows the server's answer if it refuses.
