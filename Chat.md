@@ -20,6 +20,14 @@ Right-click a message, or use its **More actions** button, to reply, copy its te
 
 The reaction button beside a message offers six quick choices, and **More…** opens a larger set.
 
+## GIFs
+
+Type `/giphy` (or `/gif`) at the start of the message box, then what you're looking for, as in `/giphy happy dance`. A panel of moving pictures opens above the box and follows your typing; on its own, `/giphy` shows what's trending. Click one, or move with the Up and Down arrows (Tab for the next one) and press Enter, and it's sent. Escape closes the panel, and the text then sends as typed.
+
+GIFs that other people send play in the chat. Clicking one opens it on giphy.com.
+
+This works when your Nextcloud has the [Giphy integration](https://apps.nextcloud.com/apps/integration_giphy) app with a Giphy key, which an admin adds under Administration settings. Searches and pictures go through your server, so Tala never contacts Giphy itself. A free Giphy key allows 100 searches an hour for everyone on the server together; Tala keeps recent results to spend fewer.
+
 ## Polls
 
 In a group conversation, the poll button beside the message box creates a poll: a question, two or more answers, whether people may pick more than one, and whether results stay hidden until the poll ends.

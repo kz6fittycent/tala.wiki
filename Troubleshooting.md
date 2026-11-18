@@ -40,6 +40,10 @@ Statuses come from your server's **User status** app. With it disabled, Tala hid
 
 Tala runs in a snap, which can only open files you give it. Files in your home folder work. For files on a USB drive or another disk, connect the permission once with `sudo snap connect tala:removable-media`, or use the attach button, which can open files anywhere.
 
+## /giphy shows no pictures
+
+"This server has no GIF search" or no panel at all means your Nextcloud doesn't have the Giphy integration app. "GIF search isn't set up yet" means it has the app but no Giphy key: an admin can create a free key at developers.giphy.com and paste it into the app's admin settings. "GIF search is busy" means the server's key has used its 100 searches for this hour; try again later.
+
 ## Reporting a problem
 
 Choose **Report a problem…** from the menu, or the link on the sign-in screen. You don't have to write anything: Tala's recent log and what it can check about your setup go with the report. No GitHub account is needed.
