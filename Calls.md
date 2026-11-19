@@ -1,10 +1,21 @@
 # Calls
 
-Start a call from the button in a conversation's header, or join one already running with **Join call**. During a call you can turn your microphone and camera on and off, switch noise cancellation, and hang up.
+Start a call from the button in a conversation's header, or join one already running with **Join call**. During a call you can turn your microphone and camera on and off, switch noise cancellation, change the view, and hang up.
 
-While you wait for an answer you hear a ringing tone, for up to a minute. The other person's video fills the space beside the chat, cropped to fit, and your own camera sits above the chat. With more people, everyone shares that space evenly.
+While you wait for an answer you hear a ringing tone, for up to a minute. The other person's video fills the space beside the chat, cropped to fit, and your own camera sits above the chat. With more people, they share that space as your view says (see Views below).
 
 Tala asks your camera for 1080p at up to 60 frames a second (since 0.9.2); a camera that can't do that sends the nearest it can. Your camera can take several seconds to start, depending on the camera. The call doesn't wait for it: the other side rings straight away, and your video follows once the camera is ready.
+
+## Views
+
+The **View** button in the call's controls changes what you see. Tala remembers your choices for the next call.
+
+- **Grid** shows everyone the same size, with a frame around whoever is speaking.
+- **Speaker** shows whoever is speaking large, with everyone else in a row below. It waits until they've been quiet for a moment before moving on, so it doesn't jump at every cough. To keep one person large, click them in the row; a pin shows on their name. Click them again to go back to following whoever speaks.
+- While someone shares their screen: **People below the screen**, **People beside the screen** (in a column on the right), or **Screen only**.
+- **Hide my own video** takes your own camera off your screen, so you look at the others rather than yourself. Others still see you; turn your camera off for that.
+
+Everyone's name shows on their video. With only one other person in the call, Speaker and Grid look the same. Views need Tala 0.10.0 or newer, and Tala shows other people speaking in the web client too.
 
 ## Chat during a call
 
