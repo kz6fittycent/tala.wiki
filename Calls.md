@@ -4,7 +4,7 @@ Start a call from the button in a conversation's header, or join one already run
 
 While you wait for an answer you hear a ringing tone, for up to a minute. The other person's video fills the space beside the chat, cropped to fit, and your own camera sits above the chat. With more people, everyone shares that space evenly.
 
-Your camera can take several seconds to start, depending on the camera. The call doesn't wait for it: the other side rings straight away, and your video follows once the camera is ready.
+Tala asks your camera for 1080p at up to 60 frames a second (since 0.9.2); a camera that can't do that sends the nearest it can. Your camera can take several seconds to start, depending on the camera. The call doesn't wait for it: the other side rings straight away, and your video follows once the camera is ready.
 
 ## Chat during a call
 
@@ -29,7 +29,7 @@ The **Background and touch up** button beside the camera button lets you choose 
 - One of Tala's pictures: Sky, Wall, Hills, Leaves or Lights.
 - **Add a picture…** for one of your own: a JPEG, PNG, WebP, GIF or BMP. Tala keeps a copy, so moving or deleting the original doesn't matter, and **Change picture…** swaps it. A picture is cropped to fit the camera's shape, from the middle.
 
-Tala finds you in each frame on your own computer, so it works the same with or without the High Performance Backend, and nothing extra goes to the server. Tala remembers your choice for the next call. It uses some processor time while it's on (about half of one core on a recent desktop), and it's off while your camera is. Pictures need Tala 0.9.0 or newer.
+Tala finds you in each frame on your own computer, so it works the same with or without the High Performance Backend, and nothing extra goes to the server. Tala remembers your choice for the next call. It uses a fair amount of processor time while it's on, and it's off while your camera is. Since 0.9.2 Tala asks your camera for 1080p at up to 60 frames a second, so with a camera that can do that, a blur takes about one and three quarter cores of a recent desktop (a picture a little less), spread across a few. At 30 frames a second it's about half that. Pictures need Tala 0.9.0 or newer.
 
 Your own preview is mirrored, as a mirror would be, so any writing in a picture reads backwards to you. Others see it the right way round.
 
@@ -37,7 +37,7 @@ Your own preview is mirrored, as a mirror would be, so any writing in a picture 
 
 Under the backgrounds, **Touch up appearance** softens fine detail on your skin, like the setting of the same name in other video apps. The slider sets how much; it takes effect when you let go, so you can watch your own preview while you choose. Eyes, eyebrows, hair and glasses stay sharp, and your background is left alone unless you've chosen one.
 
-Like backgrounds, it's done on your own computer and is off while your camera is. On its own it uses about as much processor time as a background (about half of one core on a recent desktop), and about three quarters of a core with one. Tala remembers it for the next call. It needs Tala 0.9.2 or newer.
+Like backgrounds, it's done on your own computer and is off while your camera is. On its own it uses a little less processor time than a background; together they take about two and a quarter cores at 1080p and 60 frames a second, and still keep up on a recent desktop, just under 60. Tala remembers it for the next call. It needs Tala 0.9.2 or newer.
 
 ## Sharing your screen
 
