@@ -8,6 +8,8 @@ Tala asks your camera for 1080p at up to 60 frames a second (since 0.9.2); a cam
 
 ## Views
 
+![Speaker view with the View menu open: Speaker, Grid, the choices for a shared screen, and Hide my own video](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/call-speaker.png)
+
 The **View** button in the call's controls changes what you see. Tala remembers your choices for the next call.
 
 - **Grid** shows everyone the same size, with a frame around whoever is speaking.
@@ -15,15 +17,19 @@ The **View** button in the call's controls changes what you see. Tala remembers 
 - While someone shares their screen: **People below the screen**, **People beside the screen** (in a column on the right), or **Screen only**.
 - **Hide my own video** takes your own camera off your screen, so you look at the others rather than yourself. Others still see you; turn your camera off for that.
 
-Everyone's name shows on their video. With only one other person in the call, Speaker and Grid look the same. Views need Tala 0.10.0 or newer, and Tala shows other people speaking in the web client too.
+Everyone's name shows at the top of their video. With only one other person in the call, Speaker and Grid look the same. Views need Tala 0.10.0 or newer, and Tala shows other people speaking in the web client too.
 
 ## Chat during a call
+
+![A call in grid view with three people, the one speaking framed, and the chat beside them under your own camera](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/call-grid.png)
 
 The conversation's chat sits beside the video, under your own camera, so you can share a link or a file without leaving the call. In a narrow window it goes under the video instead. The chat button in the call's controls hides it, giving the video the whole window, and Tala remembers your choice for the next call.
 
 While the chat is hidden, new messages in that conversation appear as popups, and the chat button shows how many are unread.
 
 ## Noise cancellation
+
+![The call's controls with noise cancellation on, and the chat button showing two unread messages](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/call-noise.png)
 
 The button beside the microphone button turns noise cancellation on and off. It takes background noise out of your microphone before it goes to the call: typing, fans, a dog barking, other people talking further away. Your voice comes through as it was.
 
@@ -32,6 +38,8 @@ It runs on your own computer, using [RNNoise](https://gitlab.xiph.org/xiph/rnnoi
 Turn it off if you're playing music to the call: it treats music much as it treats noise.
 
 ## Your background
+
+![The Background dialog with the Hills picture chosen and Touch up appearance switched on](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/call-background.png)
 
 The **Background and touch up** button beside the camera button lets you choose what's behind you, in what others see and in your own preview:
 
@@ -46,17 +54,19 @@ Your own preview is mirrored, as a mirror would be, so any writing in a picture 
 
 ## Touch up appearance
 
-Under the backgrounds, **Touch up appearance** softens fine detail on your skin, like the setting of the same name in other video apps. The slider sets how much; it takes effect when you let go, so you can watch your own preview while you choose. Eyes, eyebrows, hair and glasses stay sharp, and your background is left alone unless you've chosen one.
+Under the backgrounds (in the picture above), **Touch up appearance** softens fine detail on your skin, like the setting of the same name in other video apps. The slider sets how much; it takes effect when you let go, so you can watch your own preview while you choose. Eyes, eyebrows, hair and glasses stay sharp, and your background is left alone unless you've chosen one.
 
 Like backgrounds, it's done on your own computer and is off while your camera is. With graphics doing the work, it adds next to nothing. On the processor alone it uses a little less than a background, and the two together take about two and a quarter cores at 1080p and 60 frames a second. Tala remembers it for the next call. It needs Tala 0.9.2 or newer.
 
 ## Sharing your screen
 
+![Sharing a slide, with the bar saying so and everyone's video in a column beside it](https://raw.githubusercontent.com/wiki/kz6fittycent/tala/images/call-screen.png)
+
 The screen share button in the call's controls opens your desktop's own picker, where you choose a whole screen or a single window. Cancel it and nothing is shared.
 
 While you share, a bar above the call says so, with **Stop sharing**. Your shared screen also shows in the call, as the others see it, so you can follow along while you present. If you share the whole screen while Tala is in view, that picture shows itself inside itself; sharing a single window avoids it. Closing a window you're sharing stops the share too.
 
-When someone else shares their screen, it takes the main space, uncropped, with everyone's video in a row below it. Seeing other people's screens needs Tala 0.5.1 or newer, and sharing your own needs 0.6.0.
+When someone else shares their screen, it takes the main space, uncropped, with everyone's video in a row below it, or beside it or hidden, as you chose under **View**. With people beside the screen, your own video heads their column. Seeing other people's screens needs Tala 0.5.1 or newer, and sharing your own needs 0.6.0.
 
 Sharing has been tried on GNOME under Wayland. Other desktops should work if they provide the screen-sharing portal, but haven't been tried.
 
