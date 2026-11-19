@@ -1,6 +1,6 @@
 # Calls
 
-Start a call from the button in a conversation's header, or join one already running with **Join call**. During a call you can turn your microphone and camera on and off, and hang up.
+Start a call from the button in a conversation's header, or join one already running with **Join call**. During a call you can turn your microphone and camera on and off, switch noise cancellation, and hang up.
 
 While you wait for an answer you hear a ringing tone, for up to a minute. The other person's video fills the space beside the chat, cropped to fit, and your own camera sits above the chat. With more people, everyone shares that space evenly.
 
@@ -12,9 +12,17 @@ The conversation's chat sits beside the video, under your own camera, so you can
 
 While the chat is hidden, new messages in that conversation appear as popups, and the chat button shows how many are unread.
 
+## Noise cancellation
+
+The button beside the microphone button turns noise cancellation on and off. It takes background noise out of your microphone before it goes to the call: typing, fans, a dog barking, other people talking further away. Your voice comes through as it was.
+
+It runs on your own computer, using [RNNoise](https://gitlab.xiph.org/xiph/rnnoise), and costs very little: about 1% of one core. It delays your voice by about 20 milliseconds. Tala remembers your choice for the next call. It's off until you turn it on, and it needs Tala 0.9.2 or newer.
+
+Turn it off if you're playing music to the call: it treats music much as it treats noise.
+
 ## Your background
 
-The **Background** button beside the camera button lets you choose what's behind you, in what others see and in your own preview:
+The **Background and touch up** button beside the camera button lets you choose what's behind you, in what others see and in your own preview:
 
 - **None**, the camera as it is.
 - **Blur**, which blurs everything behind you.
@@ -24,6 +32,12 @@ The **Background** button beside the camera button lets you choose what's behind
 Tala finds you in each frame on your own computer, so it works the same with or without the High Performance Backend, and nothing extra goes to the server. Tala remembers your choice for the next call. It uses some processor time while it's on (about half of one core on a recent desktop), and it's off while your camera is. Pictures need Tala 0.9.0 or newer.
 
 Your own preview is mirrored, as a mirror would be, so any writing in a picture reads backwards to you. Others see it the right way round.
+
+## Touch up appearance
+
+Under the backgrounds, **Touch up appearance** softens fine detail on your skin, like the setting of the same name in other video apps. The slider sets how much; it takes effect when you let go, so you can watch your own preview while you choose. Eyes, eyebrows, hair and glasses stay sharp, and your background is left alone unless you've chosen one.
+
+Like backgrounds, it's done on your own computer and is off while your camera is. On its own it uses about as much processor time as a background (about half of one core on a recent desktop), and about three quarters of a core with one. Tala remembers it for the next call. It needs Tala 0.9.2 or newer.
 
 ## Sharing your screen
 
