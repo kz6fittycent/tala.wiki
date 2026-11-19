@@ -29,7 +29,7 @@ The **Background and touch up** button beside the camera button lets you choose 
 - One of Tala's pictures: Sky, Wall, Hills, Leaves or Lights.
 - **Add a picture…** for one of your own: a JPEG, PNG, WebP, GIF or BMP. Tala keeps a copy, so moving or deleting the original doesn't matter, and **Change picture…** swaps it. A picture is cropped to fit the camera's shape, from the middle.
 
-Tala finds you in each frame on your own computer, so it works the same with or without the High Performance Backend, and nothing extra goes to the server. Tala remembers your choice for the next call. It uses a fair amount of processor time while it's on, and it's off while your camera is. Since 0.9.2 Tala asks your camera for 1080p at up to 60 frames a second, so with a camera that can do that, a blur takes about one and three quarter cores of a recent desktop (a picture a little less), spread across a few. At 30 frames a second it's about half that. Pictures need Tala 0.9.0 or newer.
+Tala finds you in each frame on your own computer, so it works the same with or without the High Performance Backend, and nothing extra goes to the server. Tala remembers your choice for the next call. It's off while your camera is. Since 0.9.2 Tala asks your camera for 1080p at up to 60 frames a second. Since 0.10.0, if your computer has a graphics card or graphics built into its processor, Tala does most of the work there: about a third of one processor core at 1080p and 60 frames a second, whichever background you choose. Without one, or if the graphics driver doesn't give the same picture, the processor does it all: about one and three quarter cores of a recent desktop for a blur at 1080p and 60 frames a second, about half that at 30. Tala checks each time and switches by itself. Pictures need Tala 0.9.0 or newer.
 
 Your own preview is mirrored, as a mirror would be, so any writing in a picture reads backwards to you. Others see it the right way round.
 
@@ -37,7 +37,7 @@ Your own preview is mirrored, as a mirror would be, so any writing in a picture 
 
 Under the backgrounds, **Touch up appearance** softens fine detail on your skin, like the setting of the same name in other video apps. The slider sets how much; it takes effect when you let go, so you can watch your own preview while you choose. Eyes, eyebrows, hair and glasses stay sharp, and your background is left alone unless you've chosen one.
 
-Like backgrounds, it's done on your own computer and is off while your camera is. On its own it uses a little less processor time than a background; together they take about two and a quarter cores at 1080p and 60 frames a second, and still keep up on a recent desktop, just under 60. Tala remembers it for the next call. It needs Tala 0.9.2 or newer.
+Like backgrounds, it's done on your own computer and is off while your camera is. With graphics doing the work, it adds next to nothing. On the processor alone it uses a little less than a background, and the two together take about two and a quarter cores at 1080p and 60 frames a second. Tala remembers it for the next call. It needs Tala 0.9.2 or newer.
 
 ## Sharing your screen
 
