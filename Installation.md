@@ -12,14 +12,13 @@ New versions go to the candidate channel first, for testing. To help test them:
     # or, if Tala is already installed:
     sudo snap refresh tala --channel=latest/candidate
 
-Then connect the permissions it needs, which aren't connected automatically:
+The camera and microphone connect on their own. Tala keeps your sign-in in your keyring through the desktop's secret portal, which needs no permission. On a desktop without that portal, Tala says it can't reach your keyring; then connect this, once:
 
     sudo snap connect tala:password-manager-service
-    sudo snap connect tala:camera
-    sudo snap connect tala:audio-record
-    sudo snap connect tala:removable-media
 
-Tala needs the first to save your sign-in, the second for video, the third for your microphone and the last to send files dragged from USB drives and other disks. Files in your home folder work without it.
+Files in your home folder can be sent without anything more. If files dragged from a USB drive or another disk can't be read, connect this too:
+
+    sudo snap connect tala:removable-media
 
 ## Building from source
 

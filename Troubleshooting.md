@@ -2,7 +2,7 @@
 
 ## Tala says it can't reach my keyring, or that it's locked
 
-Tala keeps your sign-in in your desktop keyring through the Secret Service, which GNOME Keyring and KDE Wallet can provide. Unlock the keyring if it asks, then choose **Try again**. If you log in automatically without a password, your desktop may ask you to unlock the keyring each time Tala starts.
+Tala keeps your sign-in in your desktop keyring, which GNOME Keyring and KDE Wallet can provide. In the snap it goes through the desktop's secret portal when there is one; without it, Tala shows the command that lets the snap reach the keyring directly (`sudo snap connect tala:password-manager-service`). Unlock the keyring if it asks, then choose **Try again**. If you log in automatically without a password, your desktop may ask you to unlock the keyring each time Tala starts.
 
 ## "Please sign in again"
 
